@@ -1,0 +1,2 @@
+
+Get-ChildItem -Path C:\ -Filter mt5setup.exe -Recurse -ErrorAction SilentlyContinue
